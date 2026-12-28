@@ -10,8 +10,8 @@ end
 class Tsplash < Formula
   desc "Speech recognition for Apple silicon with Cohere Transcribe 2"
   homepage "https://github.com/pycxxx/tsplash"
-  url "https://github.com/pycxxx/tsplash/releases/download/v0.2.0/tsplash-0.2.0-macos-arm64.tar.gz"
-  sha256 "f1e1da7b4b6a85b93b2a7234d4703cec9fa96967ca8e5c27c4169f5a08668c48"
+  url "https://github.com/pycxxx/tsplash/releases/download/v0.2.1/tsplash-0.2.1-macos-arm64.tar.gz"
+  sha256 "4d27d64325841e83c753e88ee7be493838938002ad12b0e4803e0af55434030d"
   license "Apache-2.0"
 
   depends_on arch: :arm64
